@@ -1,0 +1,6 @@
+{
+  "name": "Bunz Up",
+  "description": "Bunz Up — Shahardagi eng mazali hot-doglar, kombo to'plamlar va tezkor yetkazib berish.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
